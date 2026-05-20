@@ -1,0 +1,13 @@
+
+{
+  "name": "school-tournament-platform",
+  "version": "1.0.0",
+  "description": "Платформа для организации школьных турниров",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

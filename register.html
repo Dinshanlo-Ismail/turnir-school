@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация команды</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Регистрация команды</h1>
+    <a href="/">Главная</a>
+  </header>
+
+  <div class="container">
+
+    <form method="POST" action="/register">
+
+      <label>Название команды</label>
+      <input type="text" name="team" required>
+
+      <label>Школа</label>
+      <input type="text" name="school" required>
+
+      <label>Капитан команды</label>
+      <input type="text" name="captain" required>
+
+      <label>Турнир</label>
+      <select name="tournament">
+        <option>Футбольная лига</option>
+        <option>Шахматный турнир</option>
+        <option>Киберспортивный кубок</option>
+      </select>
+
+      <button type="submit">Зарегистрировать</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
